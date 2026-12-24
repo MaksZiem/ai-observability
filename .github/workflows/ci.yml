@@ -53,11 +53,11 @@ jobs:
           - app: backend
           - app: frontend
             build-args: |
-              NEXT_PUBLIC_API_URL=https://api.ai-observability.zmax-dev.pl/api
+              NEXT_PUBLIC_API_URL=https://api.observability.zmax-dev.pl/api
           - app: frontend
             variant: test
             build-args: |
-              NEXT_PUBLIC_API_URL=https://api.ai-observability-test.zmax-dev.pl/api
+              NEXT_PUBLIC_API_URL=https://api.observability-test.zmax-dev.pl/api
     steps:
       - uses: actions/checkout@v4
       - uses: docker/setup-buildx-action@v3
