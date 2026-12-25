@@ -16,6 +16,7 @@ tags: [observability, incident-response, sre, logs, distributed-tracing, error-t
 repo: https://github.com/MaksZiem/ai-observability
 demo: https://observability.zmax-dev.pl
 apiDocs: https://api.observability.zmax-dev.pl/api/docs
+online: true
 quality:
   tests: 117
   kinds: [unit, frontend]
